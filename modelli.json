@@ -1,0 +1,91 @@
+[
+  {
+    "id": "qwen",
+    "name": "Qwen3.5 9B",
+    "repo": "lmstudio-community/Qwen3.5-9B-GGUF",
+    "key": "qwen3.5-9b",
+    "license": "https://huggingface.co/Qwen/Qwen3.5-9B/blob/main/LICENSE",
+    "files": [
+      {
+        "name": "Qwen3.5-9B-Q4_K_M.gguf",
+        "relative": "lmstudio-community/Qwen3.5-9B-GGUF/Qwen3.5-9B-Q4_K_M.gguf",
+        "url": "https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF/resolve/1379f25c6b505a3fc737bd7818cb09389cf807c1/Qwen3.5-9B-Q4_K_M.gguf",
+        "sha256": "cd76ec205963b3b33350093e6904d9de16c4e666fd104e1f632d25c7f15f2a13",
+        "bytes": 5627044256,
+        "localMatches": true
+      },
+      {
+        "name": "mmproj-Qwen3.5-9B-BF16.gguf",
+        "relative": "lmstudio-community/Qwen3.5-9B-GGUF/mmproj-Qwen3.5-9B-BF16.gguf",
+        "url": "https://huggingface.co/lmstudio-community/Qwen3.5-9B-GGUF/resolve/1379f25c6b505a3fc737bd7818cb09389cf807c1/mmproj-Qwen3.5-9B-BF16.gguf",
+        "sha256": "330d17547bfdbcd0e7a0cb3f4b06b4ceeac0aaa1e449122d9d66ef957aeb74b3",
+        "bytes": 921704480,
+        "localMatches": true
+      }
+    ],
+    "revision": "1379f25c6b505a3fc737bd7818cb09389cf807c1",
+    "bytes": 6548748736
+  },
+  {
+    "id": "gemma-small",
+    "name": "Gemma 4 E4B",
+    "repo": "lmstudio-community/gemma-4-E4B-it-GGUF",
+    "key": "google/gemma-4-e4b",
+    "license": "https://ai.google.dev/gemma/terms",
+    "files": [
+      {
+        "name": "gemma-4-E4B-it-Q4_K_M.gguf",
+        "relative": "lmstudio-community/gemma-4-E4B-it-GGUF/gemma-4-E4B-it-Q4_K_M.gguf",
+        "url": "https://huggingface.co/lmstudio-community/gemma-4-E4B-it-GGUF/resolve/99210a71094c6aa8559f764e0cadedd7d89de94d/gemma-4-E4B-it-Q4_K_M.gguf",
+        "sha256": "0ffb122c8b6921f13cbc34186e052524d0b5803b17f4867b7197a561400b3770",
+        "bytes": 5335291936,
+        "localMatches": false
+      },
+      {
+        "name": "mmproj-gemma-4-E4B-it-BF16.gguf",
+        "relative": "lmstudio-community/gemma-4-E4B-it-GGUF/mmproj-gemma-4-E4B-it-BF16.gguf",
+        "url": "https://huggingface.co/lmstudio-community/gemma-4-E4B-it-GGUF/resolve/99210a71094c6aa8559f764e0cadedd7d89de94d/mmproj-gemma-4-E4B-it-BF16.gguf",
+        "sha256": "bdfc4935857658dfdc8d1adebfa3897c2fec8b3323410f4f73ade36d6efa02be",
+        "bytes": 991551840,
+        "localMatches": false
+      }
+    ],
+    "revision": "99210a71094c6aa8559f764e0cadedd7d89de94d",
+    "bytes": 6326843776
+  },
+  {
+    "id": "gemma-large",
+    "name": "Gemma 4 31B QAT Balanced",
+    "repo": "HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP",
+    "key": "gemma4-31b-qat-uncensored-hauhaucs-balanced-mtp@q4_k_m",
+    "license": "https://ai.google.dev/gemma/terms",
+    "files": [
+      {
+        "name": "Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-Q4_K_M.gguf",
+        "relative": "HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-Q4_K_M.gguf",
+        "url": "https://huggingface.co/HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP/resolve/9654466e82d83f5ebfe1518a369bc5900873abb1/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-Q4_K_M.gguf",
+        "sha256": "71667f9e601a4b914a98425c59150b731f6e15d260d661dbd1f1ee07469fc7db",
+        "bytes": 18687062176,
+        "localMatches": true
+      },
+      {
+        "name": "mmproj-Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-BF16.gguf",
+        "relative": "HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP/mmproj-Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-BF16.gguf",
+        "url": "https://huggingface.co/HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP/resolve/9654466e82d83f5ebfe1518a369bc5900873abb1/mmproj-Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-BF16.gguf",
+        "sha256": "7bef0d0fb3e85fc2941ec5f1c375febf3742645f158132a43ced557093aea841",
+        "bytes": 1200726016,
+        "localMatches": true
+      },
+      {
+        "name": "mtp-gemma-4-31B-it.gguf",
+        "relative": "HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP/mtp-gemma-4-31B-it.gguf",
+        "url": "https://huggingface.co/HauhauCS/Gemma4-31B-QAT-Uncensored-HauhauCS-Balanced-MTP/resolve/9654466e82d83f5ebfe1518a369bc5900873abb1/mtp-gemma-4-31B-it.gguf",
+        "sha256": "b5c4e583fc5982439080114bbc1b7edaec361f9d4c9193d6bed606a3de401b62",
+        "bytes": 279954368,
+        "localMatches": true
+      }
+    ],
+    "revision": "9654466e82d83f5ebfe1518a369bc5900873abb1",
+    "bytes": 20167742560
+  }
+]
