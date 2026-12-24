@@ -1,17 +1,19 @@
-# SOFI — Uscorp Tech
+# SOFI - Uscorp Tech
 
-Assistente IA locale per Windows, con chat e programmazione, server personale e client Windows / Android.
+Assistente Windows con modelli locali oppure il proprio ChatGPT, ambiente di programmazione e client Windows / Android.
 
 [Pagina ufficiale e requisiti](https://www.uscorp.it/download/sofi/) · [Download e release](https://github.com/uscorptech/SOFI-Releases/releases) · [Guida](https://www.uscorp.it/aggiornamenti/sofi/SOFI-Guida.html)
 
-Versioni: Desktop/server **2.9.0**, client Windows **2.6.1**, Android **1.1.0**.
+Versioni: Desktop/server **3.1.0**, client Windows **2.8.0**, Android **1.3.0**.
 
-Il setup scarica LM Studio e i modelli dalle rispettive fonti ufficiali: non sono ospitati in questo repository. I manifest riportano revisioni e impronte. Gli aggiornamenti interni usano il canale firmato su uscorp.it. Le compilazioni Windows non hanno ancora firma Authenticode.
+Nuovo: barra compatta, secondo parere, modalità ibrida, revisione dell’anteprima, ricerca web con fonti, dossier con citazioni verificate, contesto selezionabile, canvas modificabile ed esportabile, skill Computer Windows facoltativa sul PC effettivo.
 
-Host: Windows 11 x64, AVX2, NVIDIA RTX 12 GB, 32 GB RAM (64 GB selezionando il 31B), SSD 80 GB liberi. Consigliati 64 GB RAM, GPU 24 GB e 120 GB liberi. Client: Windows 11 x64 / 8 GB RAM; Android 8+.
+Android può usare il proprio ChatGPT direttamente, anche con PC spento, con credenziali e chat cifrate sul telefono. Le chat si sincronizzano al server associato quando è raggiungibile e l’app è aperta; il proprietario del server può leggerle. Le credenziali ChatGPT del telefono non sono trasferite.
 
-Le conversazioni remote sono visibili al proprietario del server. I progetti del client Windows restano sul client e sono trasferibili su richiesta. Tailscale richiede account e autorizzazioni personali.
+Solo Online Windows: Windows 11 x64, 8 GB RAM, 8 GB liberi e Internet, nessuna GPU dedicata o LM Studio obbligatori. Modelli e funzioni dipendono dal proprio account ChatGPT. Locale: CPU AVX2, NVIDIA RTX 12 GB, 32 GB RAM (64 GB per 31B), SSD 80 GB liberi; consigliati 64 GB RAM, GPU 24 GB e 120 GB liberi. Client Windows: Win11 x64 / 8 GB RAM e server autorizzato; Android 8+.
 
-Non sono inclusi dati personali, cronologie, pesi, file di collegamento o chiavi private.
+Il setup scarica LM Studio e i modelli dalle fonti ufficiali solo quando selezionati; i manifest fissano revisioni e impronte. Canali interni firmati su uscorp.it. Le compilazioni Windows non hanno firma Authenticode. Accessi, UAC, CAPTCHA e verifiche Windows restano manuali.
+
+Non sono inclusi dati personali, cronologie, pesi, file di collegamento o chiavi private. I progetti del client Windows restano sul client e sono trasferibili su richiesta. Tailscale è necessario per la modalità tramite server, con autorizzazioni personali.
 
 © 2026 Uscorp Tech. Ideazione e sviluppo: Umberto Selva. Diritti e licenze dei componenti terzi restano distinti.
