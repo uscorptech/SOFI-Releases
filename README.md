@@ -4,9 +4,9 @@ Assistente Windows con modelli locali oppure il proprio ChatGPT, ambiente di pro
 
 [Pagina ufficiale e requisiti](https://www.uscorp.it/download/sofi/) · [Download e release](https://github.com/uscorptech/SOFI-Releases/releases) · [Guida](https://www.uscorp.it/aggiornamenti/sofi/SOFI-Guida.html)
 
-Versioni: Desktop/server **3.1.2**, client Windows **2.8.2**, Android **1.7.0**.
+Versioni: Desktop/server **3.1.3**, client Windows **2.8.3**, Android **1.7.1**.
 
-Nuovo su Android: voce Android selezionabile, biblioteca cifrata con PDF e documenti e riferimenti alle pagine, condivisione dalle altre app, taccuino modificabile con versione precedente, promemoria locali e backup personale cifrato. Memoria temporanea e provenienza dei ricordi, schemi e grafici espandibili esportabili PNG/PDF. Ricerca Web, progetti, Markdown e aggiornamenti interni conservati. Desktop/server e client Windows restano rispettivamente 3.1.2 e 2.8.2.
+Nuovo su Android: voce Android selezionabile, biblioteca cifrata con PDF e documenti e riferimenti alle pagine, condivisione dalle altre app, taccuino modificabile con versione precedente, promemoria locali e backup personale cifrato. Memoria temporanea e provenienza dei ricordi, schemi e grafici espandibili esportabili PNG/PDF. Ricerca Web, progetti, Markdown e aggiornamenti interni conservati. Desktop/server e client Windows restano rispettivamente 3.1.3 e 2.8.3.
 
 Android può usare il proprio ChatGPT direttamente, anche con PC spento, con credenziali e chat cifrate sul telefono. Le chat si sincronizzano al server associato quando è raggiungibile e l’app è aperta; il proprietario del server può leggerle. Le credenziali ChatGPT del telefono non sono trasferite.
 
@@ -17,3 +17,5 @@ Il setup scarica LM Studio e i modelli dalle fonti ufficiali solo quando selezio
 Non sono inclusi dati personali, cronologie, pesi, file di collegamento o chiavi private. I progetti del client Windows restano sul client e sono trasferibili su richiesta. Tailscale è necessario per la modalità tramite server, con autorizzazioni personali.
 
 © 2026 Uscorp Tech. Ideazione e sviluppo: Umberto Selva. Diritti e licenze dei componenti terzi restano distinti.
+
+Nuova identità visiva: S geometrica antracite bordata ocra, fondo sfumato verde acqua. La stessa icona è usata da Desktop/server, client Windows, Android e installer.
