@@ -4,7 +4,7 @@ Assistente Windows con modelli locali oppure il proprio ChatGPT, ambiente di pro
 
 [Pagina ufficiale e requisiti](https://www.uscorp.it/download/sofi/) · [Download e release](https://github.com/uscorptech/SOFI-Releases/releases) · [Guida](https://www.uscorp.it/aggiornamenti/sofi/SOFI-Guida.html)
 
-Versioni: Desktop/server **3.1.0**, client Windows **2.8.0**, Android **1.3.0**.
+Versioni: Desktop/server **3.1.1**, client Windows **2.8.1**, Android **1.3.0**.
 
 Nuovo: barra compatta, secondo parere, modalità ibrida, revisione dell’anteprima, ricerca web con fonti, dossier con citazioni verificate, contesto selezionabile, canvas modificabile ed esportabile, skill Computer Windows facoltativa sul PC effettivo.
 
