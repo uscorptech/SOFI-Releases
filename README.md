@@ -4,9 +4,9 @@ Assistente Windows con modelli locali oppure il proprio ChatGPT, ambiente di pro
 
 [Pagina ufficiale e requisiti](https://www.uscorp.it/download/sofi/) · [Download e release](https://github.com/uscorptech/SOFI-Releases/releases) · [Guida](https://www.uscorp.it/aggiornamenti/sofi/SOFI-Guida.html)
 
-Versioni: Desktop/server **3.1.2**, client Windows **2.8.2**, Android **1.5.0**.
+Versioni: Desktop/server **3.1.2**, client Windows **2.8.2**, Android **1.6.0**.
 
-Nuovo su Android: ricerca Web attiva in Automatico, lettura di pagine pubbliche e ricerca nei contenuti secondo il modello, riassunti da link, confronto di fonti, citazioni apribili e Verifica sul Web. Opzioni per profondità, periodo e domini; diagnostica del modello. Aggiornamenti interni dal canale firmato uscorp.it e icona adattiva senza cornice bianca. Desktop/server e client Windows restano rispettivamente 3.1.2 e 2.8.2.
+Nuovo su Android: progetti con più conversazioni e contesto condiviso, apprendimento automatico locale di dichiarazioni personali ed estratti, temi ricorrenti indicati come osservazioni probabili. Ricordi consultabili, correggibili ed eliminabili, database protetto sul dispositivo e contesto compatto. Markdown nativo per testo, elenchi, citazioni e tabelle anche durante la risposta. Ricerca Web e aggiornamenti interni conservati. Desktop/server e client Windows restano rispettivamente 3.1.2 e 2.8.2.
 
 Android può usare il proprio ChatGPT direttamente, anche con PC spento, con credenziali e chat cifrate sul telefono. Le chat si sincronizzano al server associato quando è raggiungibile e l’app è aperta; il proprietario del server può leggerle. Le credenziali ChatGPT del telefono non sono trasferite.
 
