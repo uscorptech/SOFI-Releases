@@ -4,7 +4,9 @@ Assistente Windows con modelli locali oppure il proprio ChatGPT, ambiente di pro
 
 [Pagina ufficiale e requisiti](https://www.uscorp.it/sofi/) · [Download e release](https://github.com/uscorptech/SOFI-Releases/releases) · [Guida](https://www.uscorp.it/aggiornamenti/sofi/SOFI-Guida.html)
 
-Versioni: Desktop/server **3.3.1**, client Windows **3.0.1**, Android **1.9.0**.
+Versioni: Desktop/server **3.3.2**, client Windows **3.0.2**, Android **1.9.1**.
+
+La S ha un bordo ocra più visibile. Il setup Windows richiede i privilegi di amministratore all’apertura e mostra lo stato dei download, la verifica dei file e la ripresa della configurazione.
 
 Su Windows, a ogni avvio SOFI chiede se aprire Tailscale e LM Studio quando sono installati e chiusi. Puoi scegliere separatamente per ciascuna app.
 
