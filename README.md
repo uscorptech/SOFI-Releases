@@ -4,7 +4,9 @@ Assistente Windows con modelli locali oppure il proprio ChatGPT, ambiente di pro
 
 [Pagina ufficiale e requisiti](https://www.uscorp.it/sofi/) · [Download e release](https://github.com/uscorptech/SOFI-Releases/releases) · [Guida](https://www.uscorp.it/aggiornamenti/sofi/SOFI-Guida.html)
 
-Versioni: Desktop/server **3.3.0**, client Windows **3.0.0**, Android **1.9.0**.
+Versioni: Desktop/server **3.3.1**, client Windows **3.0.1**, Android **1.9.0**.
+
+Su Windows, a ogni avvio SOFI chiede se aprire Tailscale e LM Studio quando sono installati e chiusi. Puoi scegliere separatamente per ciascuna app.
 
 ChatGPT è la modalità iniziale. Il collegamento dell’account è facoltativo e si può configurare dal setup Windows. In Online, la ricerca web è automatica. Il client Windows e Android possono usare ChatGPT direttamente. La modalità Locale tramite server richiede Tailscale. Le app includono ricerca nelle chat, strumenti personali, promemoria e backup. I pannelli Windows distinguono la versione installata da quella del canale.
 
